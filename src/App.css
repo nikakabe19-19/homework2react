@@ -1,0 +1,15 @@
+* {
+  margin: 0%;
+  box-sizing: border-box;
+}
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main_box {
+  max-width: 350px;
+  height: 596px;
+  width: 100%;
+  background-color: red;
+}
